@@ -22,7 +22,7 @@ curl --version
 Se acaso não tiver usar o comando 
 sudo apt install curl -y
 
-Passo 6
+**Passo 6**
 Importar chave GPG e repositório do Visual Studio
 Nessa passo vamos importar para repositorio do linux a instalacao do VsCode.Segue comando:
 
@@ -32,21 +32,21 @@ gpg --no-default-keyring --keyring ./ms_signing_key_temp.gpg --export > ./ms_sig
 sudo mv ms_signing_key.gpg /etc/apt/trusted.gpg.d/
 
 
-Passo 7 
+**Passo 7 **
 Em segundo lugar, importe o Microsoft Visual Source Repository com o seguinte comando no seu terminal:
 Com a lista de programas instalados no linux, vamos importar o repositório que tem a instalacao do vscode
 
 echo "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main" | sudo tee /etc/apt/sources.list.d/vscode.list
 
-Passo 8 
+**Passo 8 **
 Atualizar a lista de repositorios do linux
 apt update
 
-Passo 9 
+**Passo 9 **
 Instalar o Vs Code
 sudo apt install code -y
 
-Passo 10 
+**Passo 10** 
 rodar pelo terminal o vscode  , digitando code ou ir pelo  menu do debiam
 
 Pronto! Agora só usar 
