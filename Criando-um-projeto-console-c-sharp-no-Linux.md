@@ -20,7 +20,7 @@ Pronto ! Criada agora o linux exige que para criar arquivos nessa pasta ,é prec
 ## **sexto** 
 Para deixar vamos entrar na pasta cd primeiro_console e enter
 Pronto agora é só dar permissao
-##**Setimo **
+###**Setimo **
 Para dar permissao digite o seguinte comando chmod -R 777 ./
 Pronto agora é so criar o projeto
 digite o seguinte comando dotnet new console --framework net6.0
